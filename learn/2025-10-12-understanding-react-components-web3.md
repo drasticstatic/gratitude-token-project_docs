@@ -9,7 +9,7 @@ tags: [development, technical, blockchain, web3]
 
 Building a decentralized application (dApp) requires more than just smart contracts—it demands a beautiful, intuitive frontend that bridges the gap between blockchain technology and human experience. In this deep dive, we'll explore the React component architecture powering **Ethereal Offering**, our sacred token burning and DAO governance platform.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## 🏗️ The Foundation: Component-Based Architecture
 

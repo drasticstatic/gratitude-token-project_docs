@@ -9,7 +9,7 @@ tags: [recovery, psychedelics, spirituality, healing, community]
 
 *A personal reflection on the intersection of 12-step recovery, psychedelic medicine, and blockchain technology.*
 
-<!--truncate-->
+{/*truncate*/}
 
 ## 🌿 A message from the Developer
 
@@ -23,7 +23,7 @@ The program gave me a framework for living. The fellowship gave me community. Th
 
 But there was still something missing...
 
-<!--truncate-->
+{/*truncate*/}
 
 ---
 

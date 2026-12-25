@@ -1,8 +1,8 @@
-<!-- 
+{/* 
 This document outlines the whitepaper for the "Spiritual Hashrate Fellowship," a decentralized protocol blending spiritual principles with blockchain technology, introducing the concept of a "Spiritual Hash Rate Protocol."
 
 A summary of the fellowship's purpose as a living ecosystem harmonizing inner transformation with communal trust.
--->
+*/}
 # Whitepaper | Spiritual Hashrate Fellowship
 
 **v0.1 – “Proof of You” Edition**  
