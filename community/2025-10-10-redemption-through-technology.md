@@ -11,7 +11,7 @@ tags: [community, healing, announcements, spiritual]
 
 This project is more than code. More than tokens. More than smart contracts. **Ethereal Offering** is a living testament to the power of redemption—a bridge between ancient wisdom and modern technology, between suffering and healing, between separation and unity.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## 🌅 The Journey Home
 

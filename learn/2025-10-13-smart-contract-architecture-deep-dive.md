@@ -9,7 +9,7 @@ tags: [solidity, smart-contracts, ethereum, architecture, technical]
 
 Welcome to a comprehensive exploration of the **Ethereal Offering smart contract architecture**. In this post, we'll dive deep into how our contracts are structured, the design patterns we use, and the security considerations that guide our development.
 
-<!--truncate-->
+{/*truncate*/}
 
 ## 🏗️ Contract Overview
 
