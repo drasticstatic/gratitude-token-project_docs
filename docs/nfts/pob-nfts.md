@@ -531,7 +531,7 @@ POB NFTs are inspired by ancient practices:
 - **[My POB NFTs](https://etherealoffering.org/nfts)** - View your collection
 - **[POB Gallery](https://etherealoffering.org/gallery)** - Community art
 - **[Leaderboard](https://etherealoffering.org/leaderboard)** - Top burners
-- **[Making Offerings Tutorial](/docs/tutorial/03-making-offerings)** - Step-by-step guide
+- **[Making Offerings Tutorial](/docs/tutorial/making-offerings)** - Step-by-step guide
 
 ---
 

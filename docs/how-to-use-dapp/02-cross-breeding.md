@@ -374,7 +374,7 @@ Now that you understand cross-breeding:
 → Continue to [Altar Burn Ceremony](./03-altar-burn.md)
 
 **Want to trade your tokens?**
-→ Jump to [Token Swap (AMM/DEX)](./04-token-swap.md)
+→ Jump to [Token Swap (AMM/DEX)](./06-token-swap.md)
 
 ---
 

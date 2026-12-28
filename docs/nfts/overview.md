@@ -286,10 +286,10 @@ Use mushrooms for additional benefits:
 
 ## 📚 Learn More
 
-- **[Breeding Guide](/docs/nfts/breeding-guide)** - Master the breeding system
-- **[Marketplace Tutorial](/docs/nfts/marketplace)** - Buy and sell mushrooms
-- **[Trait Reference](/docs/nfts/traits)** - Complete trait catalog
-- **[Growing Guide](/docs/nfts/growing)** - Maximize your harvests
+- **[Breeding Guide](/docs/nfts/mushroom-breeding)** - Master the breeding system
+- **Marketplace Tutorial** *(page not written yet)* - Buy and sell mushrooms
+- **Trait Reference** *(page not written yet)* - Complete trait catalog
+- **Growing Guide** *(page not written yet)* - Maximize your harvests
 
 ---
 

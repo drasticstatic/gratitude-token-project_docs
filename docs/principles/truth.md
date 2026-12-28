@@ -47,5 +47,5 @@ Truth, in the deepest sense, is what remains when illusion falls away. Eventuall
 
 ## Further reading
 
-- Research & Development → Blockchain: [Zero Knowledge and ACIM](/research-and-development/specialized/blockchain/zero-knowledge-and-acim)
-- Research & Development → Spiritual: [ZK + ACIM (Spiritual)](/research-and-development/specialized/spiritual/zero-knowledge-and-acim)
+- Research & Development → Blockchain: [Zero Knowledge and ACIM](/docs/research-and-development/specialized/blockchain/zero-knowledge-and-acim)
+- Research & Development → Spiritual: [ZK + ACIM (Spiritual)](/docs/research-and-development/specialized/spiritual/zero-knowledge-and-acim)

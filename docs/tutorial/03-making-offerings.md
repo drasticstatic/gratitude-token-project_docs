@@ -409,5 +409,5 @@ Making an offering is not a transaction—it's a **transformation**. You're not 
 
 ---
 
-**Next:** [Staking PSILO for MDAO →](./04-staking-psilo)
+**Next:** [Staking PSILO for MDAO →](./06-staking-psilo.md)
 

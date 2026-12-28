@@ -44,7 +44,7 @@ Before diving into specific features, make sure you have:
 
 ### Foundation
 1. [Getting Started Guide](#getting-started-guide)
-2. [Understanding Your Tokens](#understanding-your-tokens)
+2. [Understanding Your Tokens](#understanding-our-tokens)
 3. [Frequently Asked Questions](#frequently-asked-questions)
 
 ### Core Features

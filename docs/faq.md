@@ -104,7 +104,7 @@ When you make an offering at the Sacred Altar:
 4. **ETH goes to treasury** - Funds the mission
 5. **Intention is recorded** - Your prayer/intention stored on-chain (encrypted)
 
-**See:** [Making Offerings Tutorial](/docs/tutorial/03-making-offerings)
+**See:** [Making Offerings Tutorial](/docs/tutorial/making-offerings)
 
 ### Can I get my burned tokens back?
 
@@ -501,7 +501,7 @@ We're working with professional security auditors to review all smart contracts 
 
 - **[Whitepaper](/docs/whitepaper/introduction)** - Full vision and philosophy
 - **[Tokenomics](/docs/tokenomics/overview)** - Complete token guide
-- **[Tutorial](/docs/tutorial/01-getting-started)** - Step-by-step guides
+- **[Tutorial](/docs/tutorial/getting-started)** - Step-by-step guides
 - **[GitHub](https://github.com/drasticstatic/gratitude-token-project)** - Source code
 - **[Discord](https://discord.gg/psanctuary)** - Community chat
 

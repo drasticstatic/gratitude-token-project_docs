@@ -147,7 +147,7 @@ Convert PSILO into governance power:
 3. Choose lock period (30 days - 4 years)
 4. Earn MDAO tokens (governance rights)
 
-**See:** [Staking PSILO →](./03-staking-psilo)
+**See:** [Staking PSILO →](./06-staking-psilo.md)
 
 ### Option 3: Provide Liquidity
 Earn fees by providing liquidity:
@@ -156,7 +156,7 @@ Earn fees by providing liquidity:
 3. Receive LP tokens
 4. Earn 20% of swap fees
 
-**See:** [Providing Liquidity →](./05-providing-liquidity)
+**See:** [Providing Liquidity →](./05-providing-liquidity.md)
 
 ## ⚠️ Important Considerations
 

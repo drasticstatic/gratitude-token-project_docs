@@ -18,7 +18,7 @@ title: ⚡ Quick Reference
 ### Key Pages
 - **[The Living Offering Poem](/)** - Click the button on homepage
 - **[R&D Archive](/docs/research-and-development/overview)** - Complete knowledge base
-- **[The Codex](/docs/research-and-development/codex)** - Formal documentation
+- **[The Codex](/docs/research-and-development/codex/introduction)** - Formal documentation
 - **[Elevator Pitch](/docs/research-and-development/analysis/elevator-pitch)** - Quick project summary
 - **[SyncDocs 2025-10-24](/docs/SyncDocs2025_10-24/overview)** - Front-end technical reference
 
@@ -28,27 +28,27 @@ title: ⚡ Quick Reference
 
 ### 🔥 For Spiritual Context (15 min)
 1. [The Living Offering](/) - Homepage modal
-2. [Fatherhood & Fellowship](/docs/research-and-development/codex/02-fatherhood-fellowship)
-3. [Spiritual Foundation](/docs/research-and-development/codex/03-spiritual-foundation)
-4. [Healing Through Witnessing](/docs/research-and-development/specialized/spiritual/healing-through-witnessing)
+2. [Fatherhood & Fellowship](/docs/research-and-development/codex/fatherhood-fellowship)
+3. [Spiritual Foundation](/docs/research-and-development/codex/spiritual-foundation)
+4. [Healing Through Witnessing](/docs/research-and-development/specialized/spiritual/healing-through-witnessing-truth)
 
 ### 💻 For Technical Understanding (30 min)
-1. [Blockchain Development Assistance](/docs/research-and-development/core-conversations/01-blockchain-development-assistance)
-2. [Technical Architecture](/docs/research-and-development/codex/05-technical-architecture)
+1. [Blockchain Development Assistance](/docs/research-and-development/core-conversations/blockchain-development-assistance)
+2. [Technical Architecture](/docs/research-and-development/codex/technical-architecture)
 3. [Front-End Overview](/docs/SyncDocs2025_10-24/frontend/overview)
-4. [Tokenomics](/docs/research-and-development/codex/06-tokenomics)
+4. [Tokenomics](/docs/research-and-development/codex/tokenomics)
 
 ### 💰 For Investors/Mentors (10 min)
 1. [Elevator Pitch](/docs/research-and-development/analysis/elevator-pitch)
-2. [The Codex Introduction](/docs/research-and-development/codex/01-introduction)
-3. [Roadmap](/docs/research-and-development/codex/08-roadmap)
+2. [The Codex Introduction](/docs/research-and-development/codex/introduction)
+3. [Roadmap](/docs/research-and-development/codex/roadmap)
 4. [Treasury Management](/docs/research-and-development/specialized/treasury/allocation-models)
 
 ### 🏛️ For Use Case Examples (20 min)
-1. [Church Operations](/docs/research-and-development/specialized/use-cases/church-operations)
-2. [Policy Reform](/docs/research-and-development/specialized/use-cases/policy-reform)
-3. [Psychedelic Access](/docs/research-and-development/specialized/use-cases/psychedelic-access)
-4. [Community Platform](/docs/research-and-development/specialized/use-cases/community-platform)
+1. [Church Operations](/docs/research-and-development/specialized/use-cases/blockchain-for-church-operations)
+2. [Policy Reform](/docs/research-and-development/specialized/use-cases/blockchain-for-policy-reform)
+3. [Psychedelic Access](/docs/research-and-development/specialized/use-cases/blockchain-for-psychedelic-access)
+4. [Community Platform](/docs/research-and-development/specialized/use-cases/community-platform-vision)
 
 ---
 
@@ -120,8 +120,8 @@ title: ⚡ Quick Reference
 ## 🔍 Search by Topic
 
 ### Smart Contracts
-- [Blockchain Development](/docs/research-and-development/core-conversations/01-blockchain-development-assistance)
-- [Technical Architecture](/docs/research-and-development/codex/05-technical-architecture)
+- [Blockchain Development](/docs/research-and-development/core-conversations/blockchain-development-assistance)
+- [Technical Architecture](/docs/research-and-development/codex/technical-architecture)
 
 ### Treasury & Finance
 - [Treasury Allocation Models](/docs/research-and-development/specialized/treasury/allocation-models)
@@ -130,38 +130,38 @@ title: ⚡ Quick Reference
 - [Treasury Flow Analysis](/docs/research-and-development/analysis/treasury-flow)
 
 ### Tokens & Economics
-- [Tokenomics Codex](/docs/research-and-development/codex/06-tokenomics)
+- [Tokenomics Codex](/docs/research-and-development/codex/tokenomics)
 - [Gasless Farming Mechanics](/docs/research-and-development/specialized/tokenomics/gasless-farming-mechanics)
 - [LightPoints Liquidity](/docs/research-and-development/specialized/tokenomics/lightpoints-liquidity)
 - [DEX vs Wallet](/docs/research-and-development/specialized/tokenomics/dex-vs-wallet)
 
 ### NFTs & Identity
-- [Gratitude & Soulbound NFTs](/docs/research-and-development/core-conversations/12-gratitude-soulbound-nfts)
+- [Gratitude & Soulbound NFTs](/docs/research-and-development/core-conversations/gratitude-soulbound-nfts)
 - [Soulbound Minting](/docs/research-and-development/specialized/nfts/soulbound-minting)
 - [Renting NFTs](/docs/research-and-development/specialized/nfts/renting-nfts)
-- [Psilocybin NFT Collection](/docs/research-and-development/core-conversations/13-psilocybin-nft-collection)
+- [Psilocybin NFT Collection](/docs/research-and-development/core-conversations/psilocybin-nft-collection)
 
 ### Multi-Chain
-- [Ethereum vs Monad-LayerZero](/docs/research-and-development/specialized/blockchain/ethereum-monad-layerzero)
+- [Ethereum vs Monad-LayerZero](/docs/research-and-development/specialized/blockchain/deployment-options)
 - [Harmony ONE & Mycelium](/docs/research-and-development/specialized/blockchain/harmony-one-mycelium)
 - [Mushroom Tracking (Helium/Solana)](/docs/research-and-development/specialized/blockchain/mushroom-tracking-helium-solana)
 
 ### Governance & DAO
-- [Psanctuary & DAO Design](/docs/research-and-development/core-conversations/04-psanctuary-dao-design)
-- [Living Sabbath Protocol](/docs/research-and-development/codex/04-living-sabbath-protocol)
-- [Ecosystem](/docs/research-and-development/codex/07-ecosystem)
+- [Psanctuary & DAO Design](/docs/research-and-development/core-conversations/psanctuary-dao-design)
+- [Living Sabbath Protocol](/docs/research-and-development/codex/living-sabbath-protocol)
+- [Ecosystem](/docs/research-and-development/codex/ecosystem)
 
 ### AI & Agents
-- [Mycelium Agent Oracle](/docs/research-and-development/core-conversations/14-mycelium-agent-oracle)
+- [Mycelium Agent Oracle](/docs/research-and-development/core-conversations/mycelium-agent-oracle)
 - [Ethereal Offering Agents](/docs/research-and-development/specialized/blockchain/ethereal-offering-agents)
 - [Agent Layers Roadmap](/docs/research-and-development/roadmaps/agent-layers)
 
 ### Spiritual & Philosophy
-- [Fatherhood & Fellowship](/docs/research-and-development/codex/02-fatherhood-fellowship)
-- [Spiritual Foundation](/docs/research-and-development/codex/03-spiritual-foundation)
-- [Healing Through Witnessing](/docs/research-and-development/specialized/spiritual/healing-through-witnessing)
+- [Fatherhood & Fellowship](/docs/research-and-development/codex/fatherhood-fellowship)
+- [Spiritual Foundation](/docs/research-and-development/codex/spiritual-foundation)
+- [Healing Through Witnessing](/docs/research-and-development/specialized/spiritual/healing-through-witnessing-truth)
 - [Burnt vs Fellowship Offering](/docs/research-and-development/specialized/spiritual/burnt-vs-fellowship)
-- [Spiritual Themes Analysis](/docs/research-and-development/specialized/spiritual/spiritual-themes-analysis)
+- [Spiritual Themes Analysis](/docs/research-and-development/specialized/spiritual/analyze-spiritual-themes)
 
 ### Front-End Development
 - [Front-End Overview](/docs/SyncDocs2025_10-24/frontend/overview)

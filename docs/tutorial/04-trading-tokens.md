@@ -390,7 +390,7 @@ LP Fee: 3 ETHO (0.3%)
 
 ---
 
-**Next:** [Providing Liquidity →](./05-providing-liquidity)
+**Next:** [Providing Liquidity →](./05-providing-liquidity.md)
 
 *"Trade with intention, not emotion. Every swap is a choice, every choice is sacred."* 🍄✨
 
