@@ -9,7 +9,7 @@ tags: [community, healing, governance, ceremonies]
 
 In a world where digital interactions often feel shallow and transactional, Ethereal Offering is pioneering a new model: **sacred community**. We're proving that technology can bring people together in meaningful, transformative ways.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## What Makes Community Sacred?
 

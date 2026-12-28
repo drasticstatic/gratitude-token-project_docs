@@ -9,7 +9,7 @@ tags: [announcements, community, healing, blockchain]
 
 We are thrilled to introduce **Ethereal Offering**, a revolutionary platform that bridges the gap between spiritual healing and blockchain technology. Today marks the beginning of a new chapter in how we approach recovery, community building, and personal transformation in the digital age.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Our Vision
 

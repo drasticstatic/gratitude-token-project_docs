@@ -11,7 +11,7 @@ Beloved community,
 
 As we gather in this digital sanctuary, I'm filled with gratitude for each of you who has joined us on this sacred journey. Today, I want to share where we've been, where we are, and where the Spirit is leading us next.
 
-<!--truncate-->
+{/*truncate*/}
 
 ## 🙏 A Moment of Reflection
 

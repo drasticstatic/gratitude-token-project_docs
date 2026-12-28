@@ -9,7 +9,7 @@ tags: [tokenomics, blockchain, governance, technical]
 
 In the world of blockchain, token design is both an art and a science. A well-designed token economy can create sustainable value, align incentives, and empower communities. Today, we're diving deep into the **multi-token architecture** of Ethereal Offering—a system designed to separate concerns, prevent conflicts, and create a robust economic ecosystem.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## 🎯 Why Multiple Tokens?
 

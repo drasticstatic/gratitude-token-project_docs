@@ -9,7 +9,7 @@ tags: [development, ceremonies, blockchain, technical]
 
 The Sacred Altar represents the technological and spiritual heart of Ethereal Offering. It's where ancient ceremonial practices meet cutting-edge blockchain technology, creating something entirely new: **meaningful token burning**.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Beyond Traditional Token Burning
 
