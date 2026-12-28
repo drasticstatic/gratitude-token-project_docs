@@ -310,9 +310,9 @@ Non-transferable **reputation tokens** that track contribution history.
 ## 📚 Learn More
 
 - **[MDAO Token Details](/docs/tokenomics/mdao-token)** - Deep dive into governance token
-- **[Voting Tutorial](/docs/governance/voting-tutorial)** - Step-by-step voting guide
-- **[Treasury Dashboard](/docs/governance/treasury)** - Real-time treasury analytics
-- **[Proposal Templates](/docs/governance/proposal-templates)** - How to write proposals
+- **Voting Tutorial** *(page not written yet)* - Step-by-step voting guide
+- **Treasury Dashboard** *(page not written yet)* - Real-time treasury analytics
+- **Proposal Templates** *(page not written yet)* - How to write proposals
 
 ---
 

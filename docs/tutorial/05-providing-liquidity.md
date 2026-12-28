@@ -454,7 +454,7 @@ Pool Share: 2.5%
 
 ---
 
-**Next:** [Staking PSILO →](./06-staking-psilo)
+**Next:** [Staking PSILO →](./06-staking-psilo.md)
 
 *"Liquidity is the lifeblood of DeFi. By providing it, you nourish the entire ecosystem."* 🍄✨
 

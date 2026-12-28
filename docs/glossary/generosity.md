@@ -175,10 +175,10 @@ How might you use the platform not just as a tool, but as a spiritual practice?
 
 ## Related Concepts
 
-- [**Gratitude Tokens**](/docs/tokenomics/gratitude-tokens) — Learn how soulbound recognition works
-- [**DAO Governance**](/docs/governance/dao-overview) — Understand collective stewardship
-- [**Zero-Knowledge Proofs**](/docs/technology/zero-knowledge) — Explore anonymous integrity
-- [**Treasury Transparency**](/docs/governance/treasury) — See how value circulates
+- [**Gratitude Tokens**](/docs/tokenomics/overview) — Learn how soulbound recognition works
+- [**DAO Governance**](/docs/governance/overview) — Understand collective stewardship
+- [**Zero-Knowledge Proofs**](/docs/architecture/aleo-privacy-layer) — Explore anonymous integrity
+- **Treasury Transparency** *(page not written yet)* — See how value circulates
 
 ---
 

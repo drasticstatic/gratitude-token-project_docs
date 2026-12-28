@@ -330,7 +330,7 @@ The **founder's spiritual name**. Also known as Christopher.
 
 - **[Whitepaper](/docs/whitepaper/introduction)** - Full vision and philosophy
 - **[Tokenomics](/docs/tokenomics/overview)** - Complete token guide
-- **[Tutorial](/docs/tutorial/01-getting-started)** - Step-by-step guides
+- **[Tutorial](/docs/tutorial/getting-started)** - Step-by-step guides
 - **[FAQ](/docs/faq)** - Common questions
 
 ---

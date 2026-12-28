@@ -79,7 +79,7 @@ POB NFTs are **non-transferable**, creating permanent records of spiritual offer
 3. **[ETHO Token](./etho-token)** - Explore ceremonial burning and trading
 4. **[PSD Stablecoin](./psd-stablecoin)** - Discover stable value in crypto
 5. **[DM Token](./dm-token)** - Daily rewards and participation incentives
-6. **[NFT Ecosystem](./nft-ecosystem)** - POB and SHROOM NFTs explained
+6. **[NFT Ecosystem](/docs/nfts/overview)** - POB and SHROOM NFTs explained
 
 ## 📈 Economic Sustainability
 
@@ -105,7 +105,7 @@ As the ecosystem evolves, we're exploring:
 
 ## 📚 Learn More
 
-- **[Token Economics Blog Post](/blog/token-economics-multi-token-architecture)** - Deep dive into the architecture
+- **[Token Economics Blog Post](/learn/token-economics-multi-token-architecture)** - Deep dive into the architecture
 - **[Whitepaper](/docs/whitepaper/introduction)** - Complete project vision
 - **[DAO Governance](/docs/governance/overview)** - How decisions are made
 - **[NFT Ecosystem](/docs/nfts/overview)** - Mushroom NFTs and breeding

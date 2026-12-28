@@ -479,7 +479,7 @@ Average APY: 15.8%
 
 ---
 
-**Next:** [DAO Voting →](./07-dao-voting)
+**Next:** [DAO Voting →](/docs/how-to-use-dapp/04-dao-governance)
 
 *"Staking is a commitment. Not just to the protocol, but to the community, the vision, and the future we're building together."* 🍄✨
 

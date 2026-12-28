@@ -53,22 +53,13 @@ This site was initialized using [Docusaurus](https://docusaurus.io/), a modern s
 <a id="development"></a>
 ## 💻 Development
 
-Install dependencies:
+Node 20 or newer. The repository keeps an npm lockfile.
 
 ```bash
-yarn
-```
-
-Start a local dev server (most changes reload live, no restart needed):
-
-```bash
-yarn start
-```
-
-Build static content into `build/`, servable by any static host:
-
-```bash
-yarn build
+npm ci          # install exactly what the lockfile says
+npm start       # local dev server, reloads as you edit
+npm run build   # static site into build/
+npm run serve   # look at the built site locally (the search box works only here or live)
 ```
 
 ---
@@ -76,32 +67,19 @@ yarn build
 <a id="deployment"></a>
 ## 🚀 Deployment
 
-Using SSH:
+A merge into `main` publishes the site: [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds it and
+pushes the result to the `gh-pages` branch. Nothing is deployed by hand.
 
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<your GitHub username> yarn deploy
-```
-
-If using GitHub Pages, this builds the site and pushes to the `gh-pages` branch. Alternatively, with npm:
-
-```bash
-npm run build
-USE_SSH=true npm run deploy
-# or: GIT_USER=drasticstatic npm run deploy
-```
+A build that prints `broken links` or `broken anchors` still succeeds (`onBrokenLinks: 'warn'`), so read the warnings
+before merging.
 
 ---
 
 <a id="detailed-setup-guide"></a>
 ## 📖 Detailed Setup Guide
 
-See [`Docusaurus | SetupGuide.md`](Docusaurus%20%7C%20SetupGuide.md) for the full setup and maintenance walkthrough.
+The first setup walkthrough is kept as [`Docusaurus_SetupGuide (old).md`](Docusaurus_SetupGuide%20%28old%29.md). It is
+old: where it disagrees with this page, this page is right.
 
 ---
 

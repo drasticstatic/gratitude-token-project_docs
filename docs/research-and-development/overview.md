@@ -33,11 +33,11 @@ The foundation of our technical and spiritual architecture, organized chronologi
 Deep dives into specific technical and conceptual areas:
 
 - **[Treasury Management](./specialized/treasury/allocation-models.md)** - Allocation models, strategy comparisons, flow feedback, strategic reserves
-- **[Tokenomics & Economics](./specialized/tokenomics/)** - Gasless mechanics, farming, DEX integration, LightPoints liquidity
-- **[NFT Systems](./specialized/nfts/)** - Soulbound minting, renting mechanisms, psilocybin collections
-- **[Blockchain Integration](./specialized/blockchain/)** - Multi-chain strategies (Ethereum, Monad, LayerZero, Harmony ONE, Helium, Solana, TON, Aleo)
-- **[Spiritual & Philosophical](./specialized/spiritual/)** - Healing through witnessing, spiritual themes analysis, burnt vs fellowship offerings
-- **[Use Cases & Applications](./specialized/use-cases/)** - Church operations, policy reform, psychedelic access, community platforms
+- **[Tokenomics & Economics](./specialized/tokenomics/gasless-farming-mechanics.md)** - Gasless mechanics, farming, DEX integration, LightPoints liquidity
+- **[NFT Systems](./specialized/nfts/soulbound-minting.md)** - Soulbound minting, renting mechanisms, psilocybin collections
+- **[Blockchain Integration](./specialized/blockchain/deployment-options.md)** - Multi-chain strategies (Ethereum, Monad, LayerZero, Harmony ONE, Helium, Solana, TON, Aleo)
+- **[Spiritual & Philosophical](./specialized/spiritual/healing-through-witnessing-truth.md)** - Healing through witnessing, spiritual themes analysis, burnt vs fellowship offerings
+- **[Use Cases & Applications](./specialized/use-cases/community-platform-vision.md)** - Church operations, policy reform, psychedelic access, community platforms
 
 ### Technical Roadmaps
 
@@ -63,7 +63,7 @@ Deep synthesis and analysis of key conversations:
 
 Formal research documents suitable for academic and investor audiences:
 
-- **[Complete Whitepaper Research](./whitepaper/)** - All whitepaper-ready content organized by topic
+- **[Complete Whitepaper Research](/docs/whitepaper/introduction)** - All whitepaper-ready content organized by topic
 
 ---
 
@@ -75,7 +75,7 @@ Formal research documents suitable for academic and investor audiences:
 
 ### If You Have 30 Minutes
 - Start with **[Blockchain Development Assistance](./core-conversations/01-blockchain-development-assistance.md)**
-- Review **[Treasury Management Overview](./specialized/treasury/overview.md)**
+- Review **[Treasury Management Overview](./specialized/treasury/allocation-models.md)**
 - Check **[Narrative Training Roadmap](./roadmaps/narrative-training.md)**
 
 ### If You Have 2 Hours
@@ -95,23 +95,23 @@ Formal research documents suitable for academic and investor audiences:
 ### Technical
 - Smart Contracts → [Blockchain Development](./core-conversations/01-blockchain-development-assistance.md)
 - Scaling → [EVM Sidechain](./core-conversations/02-evm-sidechain-compression.md)
-- Multi-chain → [Blockchain Integration](./specialized/blockchain/)
+- Multi-chain → [Blockchain Integration](./specialized/blockchain/deployment-options.md)
 - AI/Agents → [Mycelium Agent Oracle](./core-conversations/14-mycelium-agent-oracle.md)
 
 ### Economic
-- Treasury → [Treasury Management](./specialized/treasury/)
-- Tokens → [Tokenomics](./specialized/tokenomics/)
+- Treasury → [Treasury Management](./specialized/treasury/allocation-models.md)
+- Tokens → [Tokenomics](./specialized/tokenomics/gasless-farming-mechanics.md)
 - Trading → [Arbitrage Scanner](./roadmaps/arbitrage-scanner.md)
 - Liquidity → [LightPoints Model](./specialized/tokenomics/lightpoints-liquidity.md)
 
 ### Spiritual
 - Foundation → [Fatherhood & Fellowship](./core-conversations/06-fatherhood-fellowship.md)
-- Healing → [Spiritual Topics](./specialized/spiritual/)
+- Healing → [Spiritual Topics](./specialized/spiritual/healing-through-witnessing-truth.md)
 - Offerings → [Burnt vs Fellowship](./specialized/spiritual/burnt-vs-fellowship.md)
 
 ### Governance
 - DAO → [Psanctuary & DAO Design](./core-conversations/04-psanctuary-dao-design.md)
-- Community → [Community Platform](./specialized/use-cases/community-platform.md)
+- Community → [Community Platform](./specialized/use-cases/community-platform-vision.md)
 - Recovery → [Fellowship Roadmap](./core-conversations/16-fellowship-roadmap.md)
 
 ---

@@ -156,7 +156,7 @@ Common scams to avoid:
 
 Now that you're set up, let's dive into using the dApp!
 
-**Continue to:** [Purchasing PSILO Tokens →](./02-purchasing-psilo)
+**Continue to:** [Purchasing PSILO Tokens →](./02-purchasing-psilo.md)
 
 ---
 

@@ -62,7 +62,8 @@ const config = {
             '**/learn-the-code/**', // Exclude learn-the-code with broken links
             '**/_*.md', // Exclude files starting with underscore
           ],
-          remarkPlugins: [require('./src/remark/removeChatGPTHeaders')],
+          // Before the defaults, so the on-page table of contents is read after the chat headings are gone.
+          beforeDefaultRemarkPlugins: [require('./src/remark/removeChatGPTHeaders')],
         },
 
         blog: false, // Disable default blog

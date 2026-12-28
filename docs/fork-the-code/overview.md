@@ -154,7 +154,7 @@ Our code is released under a **Sacred Wrapper License** (based on EPCL - Ethical
 
 #### 3. **Study the Codebase**
 - Read the [Technical Architecture](/docs/architecture/overview)
-- Review the [Smart Contract Documentation](/docs/contracts/overview)
+- Review the [Smart Contract Documentation](/docs/developers/smart-contracts)
 - Explore the [Governance Model](/docs/governance/overview)
 - Join our [Discord](https://discord.gg/psanctuary) to ask questions
 
@@ -245,7 +245,7 @@ git clone https://github.com/drasticstatic/gratitude-token-project_docs.git your
 
 ### Documentation
 - [Technical Architecture](/docs/architecture/overview)
-- [Smart Contract Reference](/docs/contracts/overview)
+- [Smart Contract Reference](/docs/developers/smart-contracts)
 - [Governance Guide](/docs/governance/overview)
 - [Deployment Checklist](/docs/fork-the-code/deployment-checklist)
 
