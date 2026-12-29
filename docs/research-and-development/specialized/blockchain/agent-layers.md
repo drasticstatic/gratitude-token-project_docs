@@ -20,8 +20,3 @@ A layered approach to agentic automation that remains values-aligned and auditab
 - Treasury rebalancing and yield ops
 - Grant triage and reputation scoring
 - Search and knowledge assistant (Omnitrove)
-
-## Link
-
-- Detailed plan: /docs/research-and-development/roadmaps/agent-layers
-

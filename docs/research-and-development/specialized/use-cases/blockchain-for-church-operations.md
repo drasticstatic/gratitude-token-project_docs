@@ -28,7 +28,6 @@ Transparent finances, participatory governance, and ethical stewardship for spir
 
 ## Links
 
-- Roadmap: /docs/research-and-development/roadmaps/church-operations
 - Governance Overview: /docs/governance/overview
 
 ## Outcomes

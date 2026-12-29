@@ -16,7 +16,6 @@ Fund integration, standardize circles, and subsidize access where legal.
 
 ## Links
 
-- Roadmap: /docs/research-and-development/roadmaps/psychedelic-access
 - Blog Deep Dive: /blog/psychedelic-integration-meets-blockchain
 
 ## Impact

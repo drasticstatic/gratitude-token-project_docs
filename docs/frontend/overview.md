@@ -75,12 +75,6 @@ See Components Catalog for details.
 - Build & Deploy: /docs/frontend/build-deploy
 - Troubleshooting: /docs/frontend/troubleshooting
 
-## Related Documentation
-
-- Extensive UI push docs: /docs/extensiveUIpush/COMPREHENSIVE_UI_DOCUMENTATION
-- Custom Components: /docs/extensiveUIpush/CUSTOM_COMPONENTS
-- Package Manifest: /docs/extensiveUIpush/PACKAGE_MANIFEST
-
 ## Spiritual-Technical Integration
 
 - Use gentle motion to support the nervous system
