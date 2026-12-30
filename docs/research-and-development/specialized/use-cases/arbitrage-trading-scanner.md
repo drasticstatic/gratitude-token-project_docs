@@ -25,10 +25,6 @@ A practical application of agent automation for extracting price inefficiencies 
 - DAO votes on risk parameters (exposure, pairs, caps)
 - Quarterly performance reviews; strategy changes via PIPs
 
-## Link to Detailed Roadmap
-
-See the technical plan in: /docs/research-and-development/roadmaps/arbitrage-scanner
-
 ## KPIs
 
 - Sharpe ratio and max drawdown

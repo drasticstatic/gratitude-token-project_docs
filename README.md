@@ -78,8 +78,10 @@ before merging.
 <a id="detailed-setup-guide"></a>
 ## 📖 Detailed Setup Guide
 
-The first setup walkthrough is kept as [`Docusaurus_SetupGuide (old).md`](Docusaurus_SetupGuide%20%28old%29.md). It is
-old: where it disagrees with this page, this page is right.
+The first setup walkthrough and the other working notes from the 2025 build are kept, unpublished, in
+[`retired-2025-working-notes/`](retired-2025-working-notes/README.md). They are old: where they disagree with this
+page, this page is right. A new page goes in `docs/` only when a visitor is meant to read it, because everything there
+is published.
 
 ---
 

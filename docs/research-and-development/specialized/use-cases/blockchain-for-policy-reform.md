@@ -21,7 +21,6 @@ Coordinate advocacy, fund campaigns transparently, and measure wins on-chain.
 
 ## Links
 
-- Roadmap: /docs/research-and-development/roadmaps/policy-reform
 - Partners: /docs/partners/overview
 
 ## Metrics

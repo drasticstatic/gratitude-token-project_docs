@@ -1,7 +1,5 @@
 # Token Economics Review (ChatGPT export)
 
-Source: docs/CHATGPT_ethereal_offering_docusaurus_packages/chatGPT exports since migration/Token economics review.json
-
 Note: This is a lenient extraction of all `parts` strings from the ChatGPT export.
 
 Let’s take another look at our token economics. We need to have a clear idea of what we’re building so I can start building and wiring smart contracts in.
